@@ -1,0 +1,395 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #fadadd;
+  text-align: center;
+  color: #5c3d2e;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #b4855a;
+  padding: 15px 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+  color: white;
+  font-family: 'Playfair Display', cursive;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #fde2e4;
+}
+
+/* HERO SECTION */
+.hero {
+  padding: 50px 20px;
+}
+
+.hero img {
+  width: 320px;
+  margin-top: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.hero img:hover {
+  transform: scale(1.05);
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  color: #5a3e2b;
+  font-size: 2.5rem;
+  margin: 25px 0 15px;
+}
+
+.hero p {
+  color: #7d5a4f;
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: #b4855a;
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #966b47;
+  transform: translateY(-3px);
+}
+
+/* CONTENT */
+.content {
+  padding: 40px;
+}
+
+/* ABOUT PAGE STYLES */
+.about-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 40px 20px;
+}
+
+.about-box {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 15px;
+  max-width: 700px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.about-box:hover {
+  transform: translateY(-5px);
+}
+
+.about-box h1 {
+  font-family: 'Playfair Display', serif;
+  color: #5a3e2b;
+  font-size: 2.4rem;
+  margin-bottom: 25px;
+}
+
+.about-box p {
+  color: #7d5a4f;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  width: 180px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* PRODUCT CARDS IMAGE STYLE */
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+/* --- CONTACT PAGE STYLES --- */
+.contact-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 40px 20px;
+}
+
+.contact-box {
+  background: white;
+  padding: 45px 60px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.contact-box:hover {
+  transform: translateY(-5px);
+}
+
+.contact-box h1 {
+  font-family: 'Playfair Display', serif;
+  color: #5a3e2b;
+  font-size: 2.4rem;
+  margin-bottom: 30px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 1.15rem;
+  margin-bottom: 18px;
+}
+
+.contact-item span {
+  font-size: 1.5rem;
+}
+
+.contact-item p,
+.contact-item a {
+  color: #7d5a4f;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+  color: #b4855a;
+}
+
+/* --- PRODUCT PROCEDURE PAGE STYLES --- */
+.procedure-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 40px 20px;
+}
+
+.procedure-box {
+  background: white;
+  padding: 45px 60px;
+  border-radius: 15px;
+  max-width: 600px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.procedure-box:hover {
+  transform: translateY(-5px);
+}
+
+.procedure-box h1 {
+  font-family: 'Playfair Display', serif;
+  color: #5a3e2b;
+  font-size: 2.4rem;
+  margin-bottom: 5px;
+}
+
+.procedure-box h2 {
+  color: #b4855a;
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.product-img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.procedure-box h3 {
+  font-family: 'Playfair Display', serif;
+  color: #5a3e2b;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.procedure-box ol {
+  text-align: left;
+  color: #7d5a4f;
+  font-size: 1.1rem;
+  line-height: 2;
+  margin-bottom: 30px;
+  padding-left: 20px;
+}
+
+/* Make cards clickable without changing look */
+.card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* --- TOOLTIP / BUBBLE TEXT STYLES --- */
+.card {
+  position: relative;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 105%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #5c3d2e;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 10;
+}
+
+.card:hover .tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(-5px);
+}
+
+/* --- LOGO TOOLTIP --- */
+.logo-link {
+  text-decoration: none;
+}
+
+.logo-container {
+  position: relative;
+  display: inline-block;
+}
+
+.logo-container .tooltip {
+  position: absolute;
+  bottom: 105%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #5c3d2e;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 10;
+}
+
+.logo-container:hover .tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(-5px);
+}
+
+/* --- BRAND STORY PAGE STYLES --- */
+.story-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 40px 20px;
+}
+
+.story-box {
+  background: white;
+  padding: 45px 60px;
+  border-radius: 15px;
+  max-width: 700px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.story-box:hover {
+  transform: translateY(-5px);
+}
+
+.story-box h1 {
+  font-family: 'Playfair Display', serif;
+  color: #5a3e2b;
+  font-size: 2.4rem;
+  margin-bottom: 25px;
+}
+
+.story-logo {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.story-box h3 {
+  font-family: 'Playfair Display', serif;
+  color: #b4855a;
+  font-size: 1.4rem;
+  margin: 25px 0 10px;
+}
+
+.story-box p {
+  color: #7d5a4f;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
